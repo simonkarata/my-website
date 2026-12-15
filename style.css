@@ -1,0 +1,60 @@
+.main-nav {
+    list-style: none;
+    display: flex;
+    justify-content: center;  
+}
+
+.main-nav li{
+    margin: 0 15px;
+}
+
+.main-nav a{
+    text-decoration: none;
+}
+.main-nav a:hover{
+    color: blueviolet;
+}
+
+/* Home page stylng on for Task 3 */
+.home-page{
+    background-color: antiquewhite; /* changes bg color*/
+}
+
+.home-page header h1{
+    text-align: center; /*Centre your name in the header.*/
+}
+/* make the welcome heading attractive. */
+#welcome-heading {
+    color: #2c3e50;
+    font-size: 2rem;
+    text-align: center;
+  }
+ 
+/* Change the font size and colour of paragraphs. */
+.home-page p{
+    font-size: 1.1rem;
+    color:rgba(26, 65, 23, 0.767);
+}
+
+/* Style your personal photograph with a border and rounded corners */
+.home-page img{
+    display: block;
+    margin: 20px auto;
+    border: 2px solid rgb(17, 17, 17);
+    border-radius: 15px;
+}
+/* add spacing around the main content. */
+.home-page .main-content{
+    /* background-color: aqua; */
+    margin:20px;
+    padding: 30px;
+}
+
+/* Give the footer a background colour and centre its text. */
+.home-page footer{
+    background-color: aqua;
+}
+.home-page footer p{
+    color: black;
+    text-align: center;
+}

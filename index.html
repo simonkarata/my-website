@@ -4,21 +4,24 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>My Personal Website</title>
+    <link rel="stylesheet" href="style.css">
 </head>
-<body>
+<body class="home-page">
     <header>
         <h1>Simon Karata</h1>
 
-        <nav>
-                <a href="/">Home</a>
-                <a href="about.html">About</a>
-                <a href="contact.html">Contact</a>
+        <nav >
+            <ul class="main-nav">
+               <li><a href="/">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="contact.html">Contact</a></li> 
+            </ul>      
         </nav>
     </header>
 
-    <main>
+    <main class="main-content">
         <section>
-            <h2>Welcome to My Portfolio</h2>
+            <h2 style="color:blueviolet;" id="welcome-heading">Welcome to My Portfolio</h2>
             <p>Hello! I am <strong>Simon</strong>, an ambitious <em>software developer</em> dedicated to building user-friendly websites. In this portfolio, expect to see my latest projects, learn about my technical journey, and discover how I can bring value to your next digital product.</p>
             
             <figure>
@@ -31,7 +34,7 @@
             <h2>My Philosophy</h2>
             <blockquote>
                 <p>"The web is for everyone, and accessibility is not a feature, it's a fundamental right."</p>
-                <footer>— <cite>Web Accessibility Initiative (WAI)</cite></footer>
+                <!-- <footer>— <cite>Web Accessibility Initiative (WAI)</cite></footer> -->
             </blockquote>
         </section>
         
