@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Holiday Gifts</title>
+    <link href="style.css" rel="stylesheet" />
+</head>
+<body>
+    <div class="layout">
+        <!-- Main Content Area -->
+        <main class="main-content">
+            <header>
+                <div class="header-top">
+                    <h1>Holiday <strong>Gifts</strong></h1>
+                    <nav class="top-nav">
+                        <a href="/">Home</a>
+                        <a href="/about.html">About Us</a>
+                        <a href="/contact.html">Services</a>
+                    </nav>
+                </div>
+            </header>
+
+            <!-- Newsletter Form -->
+            <section class="form-section">
+                <form action="#" method="POST">
+                    <h2>Join Our Newsletter</h2>
+                    <p>We send a monthly newsletter that talks more about our products and exclusive offers.</p>
+                    
+                    <div class="form-row fullname">
+                        <div class="form-group">
+                            <label for="firstname">Firstname</label>
+                            <input type="text" id="firstname" name="firstname" placeholder="John" required />
+                        </div>
+                        <div class="form-group">
+                            <label for="lastname">Lastname</label>
+                            <input type="text" id="lastname" name="lastname" placeholder="Doe" required />
+                        </div>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="email">Email</label>
+                        <input type="email" id="email" name="email" placeholder="john.doe@example.com" required />
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="kin-email">Next of kin email</label>
+                        <input type="email" id="kin-email" name="kin-email" placeholder="kin@example.com" />
+                    </div>
+                    
+                    <div class="form-group radio-group">
+                        <span class="label-title">Gender: </span>
+                        <label class="radio-label">
+                            <input type="radio" id="male" name="gender" value="male" />
+                            <span>Male</span>
+                        </label>
+                        <label class="radio-label">
+                            <input type="radio" id="female" name="gender" value="female" />
+                            <span>Female</span>
+                        </label>
+                    </div>
+                    
+                    <div class="form-group checkbox-group">
+                        <label class="checkbox-label">
+                            <input type="checkbox" id="terms" name="terms" required />
+                            <span>I accept the <a href="/terms">terms of use</a></span>
+                        </label>
+                    </div>
+
+                    <button type="submit" class="submit-btn">Subscribe</button>
+                </form>
+            </section>
+
+            <!-- Footer -->
+            <footer>
+                <ul class="footer-links">
+                    <li><a href="/">Home</a></li>
+                    <li><a href="/contact.html">Contact Us</a></li>
+                </ul>
+                <p class="copyright">&copy; 2026 Holiday Gifts. All rights reserved.</p>
+            </footer>
+        </main>
+    </div>
+</body>
+</html>
